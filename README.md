@@ -63,7 +63,7 @@ foreign keys, enabling relational data analysis.
 
 
 
-* \## Power BI Skills Demonstrated
+* ## Power BI Skills Demonstrated
 * Data cleaning and transformation using Power Query
 * Relational data modeling
 * DAX measures and KPI calculations
@@ -72,6 +72,9 @@ foreign keys, enabling relational data analysis.
 * Filter context and relationship management
 * Data visualization and business storytelling
 * KPI validation against SQL results
+* Test targeted activation campaigns for the 46
+  registered customers who made no purchases during
+  the analyzed period.
 
 
 
@@ -91,7 +94,7 @@ performance and customer behavior.
 
 
 
-!\[Sales Overview](screenshots/sales\_overview.png)
+![Sales Overview](sales_overview.png)
 
 
 
@@ -99,7 +102,7 @@ performance and customer behavior.
 
 
 
-!\[Product Performance](screenshots/product\_performance.png)
+![Product Performance](product_performance.png)
 
 
 
@@ -107,7 +110,7 @@ performance and customer behavior.
 
 
 
-!\[Customer Analysis](screenshots/customer\_analysis.png)
+![Customer Analysis](customer_analysis.png)
 
 
 
@@ -129,6 +132,10 @@ of total revenue, indicating low revenue
 concentration among individual customers.
 * Medium-value customers represented the
 largest customer segment.
+* Out of 2,000 registered customers, 1,954 (97.7%)
+made at least one purchase, while 46 customers
+remained inactive during the analyzed period.
+
 * High-value customers represent approximately 25.5%
 
 &#x20;   of purchasing customers but generate 54.8% of total revenue.
