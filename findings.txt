@@ -1,0 +1,168 @@
+
+PROJECT 2: E-commerce Sales & Customer Analysis
+Database: PostgreSQL
+
+DATASET OVERVIEW
+Customers: 2,000
+Products: 100
+Orders: 10,000
+Order items: 25,062
+
+
+Mission 1: Total Revenue
+Result: 7,377,970.63
+Insight: The business generated approximately
+7.38 million in total revenue.
+
+
+Mission 2: Total Units Sold
+Result: 33,628 units
+Insight: The business sold 33,628 product units.
+
+
+Mission 3: Total Orders
+Result: 10,000 orders
+Insight: Customers placed a total of 10,000 orders.
+
+
+Mission 4: Average Order Value (AOV)
+Result: 737.80
+Insight: Customers spend an average of 737.80
+per order.
+
+
+Mission 5: Unique Purchasing Customers
+Result: 1,954 customers
+Insight: 97.7% of registered customers have
+placed at least one order.
+
+
+Mission 6: Average Orders per Customer
+Result: 5.12
+Insight: Each purchasing customer places
+an average of 5.12 orders.
+
+
+Mission 7: Revenue per Product
+Result: Revenue calculated for all 100 products.
+
+
+Mission 8: Top 5 Products by Revenue
+
+1. Laptop Model 10: 391,533.27
+2. Laptop Model 04: 357,036.14
+3. Laptop Model 01: 336,983.18
+4. Laptop Model 08: 322,735.66
+5. Laptop Model 03: 308,841.66
+
+Insight: Laptops dominate the top five products
+by revenue. Laptop Model 10 is the highest
+revenue-generating product.
+
+
+Mission 9: Revenue by Category
+
+Electronics: 6,142,636.75
+Wearables: 669,206.58
+Audio: 399,106.50
+Accessories: 167,020.80
+
+Insight: Electronics is the dominant category,
+accounting for 83.25% of total revenue.
+The business is heavily dependent on this category.
+
+
+Mission 10: Top 5 Products by Quantity Sold
+
+1. Smartwatch Model 09: 401 units
+2. Keyboard Model 07: 398 units
+3. Headphones Model 03: 385 units
+4. Smartphone Model 01: 382 units
+5. Smartphone Model 04: 380 units
+
+Insight: The best-selling products by quantity
+are different from the top products by revenue.
+Higher sales volume does not necessarily mean
+higher revenue.
+
+
+Mission 11: Total Gross Profit
+Result: 1,987,039.24
+
+Insight: The gross profit margin stands at approximately
+26.9%, meaning that 73.1% of total revenue is absorbed
+by the cost of goods sold.
+
+Mission 12: Gross Profit by Category
+
+Results:
+Electronics: 1,657,022.82
+Wearables: 178,237.08
+Audio: 106,715.97
+Accessories: 45,063.37
+
+Insight: Electronics generates the highest gross profit.
+
+However, gross profit margins are relatively consistent
+across all four categories, ranging from 26.63% to 26.98%.
+
+Electronics and Accessories have slightly higher margins,
+but the difference is marginal.
+
+This suggests that Electronics dominates gross profit
+primarily because of its higher revenue rather than
+a substantially higher profit margin.
+
+Mission 13: Monthly Revenue
+
+Insight: Monthly revenue shows an overall upward trend.
+November and December consistently record the highest
+revenues in both years, suggesting a seasonal pattern,
+potentially driven by Black Friday and Christmas shopping.
+
+Mission 15: Yearly Revenue Growth
+
+Insight: Total revenue increased by 22.67% in 2025 compared to 2024,
+indicating strong year-over-year revenue growth.
+
+Mission 16: Top 10 Customers by Revenue
+
+Results: 2.26% of total revenue
+
+Insight:The top 10 customers account for only 2.26% of total revenue. 
+This indicates low customer concentration,
+reducing the company's dependence on a small number of high-value customers.
+
+Mission 17: Revenue by City
+
+Athens and Thessaloniki account for 51.54% of total revenue, while the remaining five cities contribute 48.46%.
+Serres accounts for the lowest share of revenue (5.73%). 
+This could be attributed to weaker business performance or a smaller population. 
+Further analysis is required to determine the underlying cause.
+
+Mission 18: Customer Segmentation
+
+Result:
+High-value : 498 number of customers
+Medium-value: 789 number of customers
+Low-value: 667 number of customers
+
+insight:Customers are classified into three segments based on their total spending.
+Medium-value customers represent the largest segment (40.38%), followed by low-value customers (34.14%) and
+high-value customers (25.49%).
+
+The company could target low-value customers with personalized promotions to encourage additional purchases and
+increase customer spending.
+
+Mission 19: Monthly Revenue Growth
+
+November 2025 recorded the highest monthly revenue growth (44.81%),
+while January 2025 experienced the largest decline (-42.82%).
+The January decline may be attributed to reduced consumer spending following the holiday season and 
+increased financial obligations at the beginning of the year.
+
+Mission 20: Cumulative Revenue
+Cumulative revenue reached 7,377,970.63 by December 2025, 
+more than double the cumulative revenue recorded at the end of 2024. 
+The fastest accumulation occurred during November and December, 
+reinforcing the seasonal pattern identified in previous missions.

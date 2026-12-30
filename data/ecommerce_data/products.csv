@@ -1,0 +1,101 @@
+product_id,product_name,category,unit_cost
+1,Laptop Model 01,Electronics,773.81
+2,Laptop Model 02,Electronics,527.77
+3,Laptop Model 03,Electronics,696.84
+4,Laptop Model 04,Electronics,771.55
+5,Laptop Model 05,Electronics,635.86
+6,Laptop Model 06,Electronics,566.93
+7,Laptop Model 07,Electronics,573.52
+8,Laptop Model 08,Electronics,681.91
+9,Laptop Model 09,Electronics,643.8
+10,Laptop Model 10,Electronics,866.36
+11,Smartphone Model 01,Electronics,284.1
+12,Smartphone Model 02,Electronics,272.63
+13,Smartphone Model 03,Electronics,398.5
+14,Smartphone Model 04,Electronics,339.2
+15,Smartphone Model 05,Electronics,390.63
+16,Smartphone Model 06,Electronics,297.8
+17,Smartphone Model 07,Electronics,391.43
+18,Smartphone Model 08,Electronics,326.84
+19,Smartphone Model 09,Electronics,244.82
+20,Smartphone Model 10,Electronics,358.25
+21,Tablet Model 01,Electronics,130.32
+22,Tablet Model 02,Electronics,276.18
+23,Tablet Model 03,Electronics,215.19
+24,Tablet Model 04,Electronics,200.21
+25,Tablet Model 05,Electronics,218.26
+26,Tablet Model 06,Electronics,196.16
+27,Tablet Model 07,Electronics,211.92
+28,Tablet Model 08,Electronics,257.57
+29,Tablet Model 09,Electronics,147.13
+30,Tablet Model 10,Electronics,280.46
+31,Monitor Model 01,Electronics,85.94
+32,Monitor Model 02,Electronics,90.4
+33,Monitor Model 03,Electronics,170.8
+34,Monitor Model 04,Electronics,165.93
+35,Monitor Model 05,Electronics,121.2
+36,Monitor Model 06,Electronics,134.35
+37,Monitor Model 07,Electronics,153.26
+38,Monitor Model 08,Electronics,88.32
+39,Monitor Model 09,Electronics,171.14
+40,Monitor Model 10,Electronics,179.15
+41,Headphones Model 01,Audio,52.78
+42,Headphones Model 02,Audio,43.9
+43,Headphones Model 03,Audio,22.76
+44,Headphones Model 04,Audio,27.63
+45,Headphones Model 05,Audio,27.71
+46,Headphones Model 06,Audio,40.41
+47,Headphones Model 07,Audio,35.72
+48,Headphones Model 08,Audio,41.97
+49,Headphones Model 09,Audio,29.26
+50,Headphones Model 10,Audio,45.41
+51,Speaker Model 01,Audio,42.78
+52,Speaker Model 02,Audio,53.63
+53,Speaker Model 03,Audio,68.29
+54,Speaker Model 04,Audio,42.27
+55,Speaker Model 05,Audio,69.58
+56,Speaker Model 06,Audio,47.83
+57,Speaker Model 07,Audio,71.26
+58,Speaker Model 08,Audio,43.97
+59,Speaker Model 09,Audio,33.07
+60,Speaker Model 10,Audio,29.6
+61,Keyboard Model 01,Accessories,31.74
+62,Keyboard Model 02,Accessories,20.68
+63,Keyboard Model 03,Accessories,15.42
+64,Keyboard Model 04,Accessories,18.59
+65,Keyboard Model 05,Accessories,20.02
+66,Keyboard Model 06,Accessories,23.43
+67,Keyboard Model 07,Accessories,14.01
+68,Keyboard Model 08,Accessories,26.36
+69,Keyboard Model 09,Accessories,28.59
+70,Keyboard Model 10,Accessories,19.83
+71,Mouse Model 01,Accessories,17.62
+72,Mouse Model 02,Accessories,17.67
+73,Mouse Model 03,Accessories,10.48
+74,Mouse Model 04,Accessories,15.81
+75,Mouse Model 05,Accessories,12.29
+76,Mouse Model 06,Accessories,11.43
+77,Mouse Model 07,Accessories,12.16
+78,Mouse Model 08,Accessories,12.15
+79,Mouse Model 09,Accessories,14.01
+80,Mouse Model 10,Accessories,15.35
+81,Smartwatch Model 01,Wearables,99.1
+82,Smartwatch Model 02,Wearables,74.59
+83,Smartwatch Model 03,Wearables,91.38
+84,Smartwatch Model 04,Wearables,137.54
+85,Smartwatch Model 05,Wearables,130.32
+86,Smartwatch Model 06,Wearables,71.69
+87,Smartwatch Model 07,Wearables,143.78
+88,Smartwatch Model 08,Wearables,115.79
+89,Smartwatch Model 09,Wearables,69.98
+90,Smartwatch Model 10,Wearables,64.63
+91,Fitness Tracker Model 01,Wearables,26.6
+92,Fitness Tracker Model 02,Wearables,53.41
+93,Fitness Tracker Model 03,Wearables,44.49
+94,Fitness Tracker Model 04,Wearables,42.6
+95,Fitness Tracker Model 05,Wearables,63.63
+96,Fitness Tracker Model 06,Wearables,29.22
+97,Fitness Tracker Model 07,Wearables,50.41
+98,Fitness Tracker Model 08,Wearables,41.8
+99,Fitness Tracker Model 09,Wearables,43.33
+100,Fitness Tracker Model 10,Wearables,55.98
